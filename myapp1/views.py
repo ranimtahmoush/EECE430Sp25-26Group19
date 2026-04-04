@@ -6,6 +6,7 @@ def index(request):
 from django.views.generic import ListView, DetailView, CreateView, UpdateView, DeleteView
 from django.urls import reverse_lazy
 from .models import VoleyPlayerList
+from .forms import VoleyPlayerListForm
 
 # List all players
 class VoleyPlayerListView(ListView):
@@ -20,14 +21,14 @@ class VoleyPlayerDetailView(DetailView):
 # Create a new player
 class VoleyPlayerCreateView(CreateView):
 	model = VoleyPlayerList
-	fields = ['name', 'date_joined', 'position', 'salary', 'contact_person']
+	form_class = VoleyPlayerListForm
 	template_name = 'voleyplayerlist_form.html'
 	success_url = reverse_lazy('voleyplayerlist-list')
 
 # Update a player
 class VoleyPlayerUpdateView(UpdateView):
 	model = VoleyPlayerList
-	fields = ['name', 'date_joined', 'position', 'salary', 'contact_person']
+	form_class = VoleyPlayerListForm
 	template_name = 'voleyplayerlist_form.html'
 	success_url = reverse_lazy('voleyplayerlist-list')
 
