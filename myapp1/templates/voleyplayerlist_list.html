@@ -1,0 +1,14 @@
+<h1>Volleyball Player List</h1>
+<a href="{% url 'voleyplayerlist-add' %}">Add New Player</a>
+<ul>
+  {% for player in object_list %}
+    <li>
+      <a href="{% url 'voleyplayerlist-detail' player.pk %}">{{ player.name }}</a>
+      ({{ player.position }})
+      <a href="{% url 'voleyplayerlist-edit' player.pk %}">Edit</a>
+      <a href="{% url 'voleyplayerlist-delete' player.pk %}">Delete</a>
+    </li>
+  {% empty %}
+    <li>No players found.</li>
+  {% endfor %}
+</ul>

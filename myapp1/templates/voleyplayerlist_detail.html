@@ -1,0 +1,8 @@
+<h1>{{ object.name }}</h1>
+<p>Date Joined: {{ object.date_joined }}</p>
+<p>Position: {{ object.position }}</p>
+<p>Salary: ${{ object.salary }}</p>
+<p>Contact Person: {{ object.contact_person }}</p>
+<a href="{% url 'voleyplayerlist-edit' object.pk %}">Edit</a> |
+<a href="{% url 'voleyplayerlist-delete' object.pk %}">Delete</a> |
+<a href="{% url 'voleyplayerlist-list' %}">Back to List</a>
