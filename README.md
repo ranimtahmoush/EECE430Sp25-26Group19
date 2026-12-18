@@ -1,4 +1,4 @@
-# Voley Player List - Django Application
+# Volleyball Roster
 
 A Django application for managing a volleyball player list with CRUD (Create, Read, Update, Delete) operations.
 
@@ -19,8 +19,8 @@ A Django application for managing a volleyball player list with CRUD (Create, Re
 
 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/EECE430Sp25-26GroupXX.git
-cd mysite1
+git clone https://github.com/ranimtahmoush/EECE430Sp25-26Group19.git
+cd EECE430Sp25-26Group19
 ```
 
 2. Create a virtual environment
@@ -68,14 +68,8 @@ The application will be available at `http://localhost:8000/`
 - `mysite1/` - Django project configuration and settings
 - `manage.py` - Django management script
 - `Dockerfile` - Docker configuration
-- `requirements.txt` - Python dependencies
+- `mysite1/requirements.txt` - Python dependencies
 
 ## Admin Panel
 
 Access the Django admin panel at `http://localhost:8000/admin/`
-
-## GitHub Integration
-
-This project is hosted on GitHub at: [EECE430Sp25-26GroupXX](https://github.com/yourusername/EECE430Sp25-26GroupXX)
-
-The Docker image is available at: [Docker Hub Repository](https://hub.docker.com/r/yourusername/voleyplayerlist)
